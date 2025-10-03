@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+.holder {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .item {
+    background: lightblue;
+    border: 2px solid #000;
+    text-align: center;
+    padding: 10px;
+  }
+  .item:nth-child(1),
+  .item:nth-child(2) {
+    flex-basis: calc((100% - 15px) / 2);
+  }
+
+
+  .item:nth-child(3),
+  .item:nth-child(4),
+  .item:nth-child(5) {
+    flex-basis: calc((100% - 30px) / 3);
+  }
